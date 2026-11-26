@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Currículo de Pedro Leal: Analista Júnior de Sistemas e estudante de Ciência da Computação em Recife, PE.">
+<meta property="og:title" content="Pedro Leal · Currículo">
+<meta property="og:description" content="Analista Júnior de Sistemas | Estudante de Ciência da Computação">
+<meta property="og:image" content="foto.png">
+<meta property="og:type" content="profile">
+<link rel="icon" href="foto.png"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"><title>Pedro Leal · Currículo</title>
+<style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Source Sans 3", sans-serif; color: #4a4a4a; font-size: 10.4pt; line-height: 1.38; }
+.page { width: 210mm; height: 297mm; display: flex; overflow: hidden; page-break-after: always; position: relative; }
+.page:last-child { page-break-after: auto; }
+.side { width: 71mm; background: #535353; color: #f2f2f2; padding: 9mm 7mm 8mm 8mm; flex-shrink: 0; }
+.main { flex: 1; padding: 11mm 10mm 8mm 9mm; }
+.photo { width: 100%; aspect-ratio: 1/1; object-fit: cover; display: block; margin-bottom: 8mm; }
+.side h3 { font-family: Poppins, sans-serif; font-weight: 600; font-size: 13pt; letter-spacing: 3.5px; color: #fff; padding-bottom: 5px; border-bottom: 1.5px solid #e8e8e8; margin: 0 0 11px; width: 86%; }
+.side section { margin-bottom: 8.5mm; }
+.contact div { display: flex; align-items: center; gap: 10px; margin-bottom: 9px; font-size: 10pt; }
+.contact svg { width: 14px; height: 14px; flex-shrink: 0; fill: #fff; }
+.edu b { display: block; font-size: 10.5pt; letter-spacing: .3px; }
+.edu .yr { font-weight: 700; margin: 3px 0 2px; display: block; }
+.side ul { list-style: none; }
+.side li { position: relative; padding-left: 13px; margin-bottom: 9px; font-size: 10pt; line-height: 1.35; }
+.side li::before { content: ""; position: absolute; left: 0; top: 6px; width: 5px; height: 5px; border-radius: 50%; background: #fff; }
+.side li b { color: #fff; }
+.side .muted { color: #d4d4d4; }
+.skill-tag { display: inline-block; border: 1px solid #9a9a9a; border-radius: 3px; padding: 1px 7px; margin: 0 4px 5px 0; font-size: 9.4pt; color: #f2f2f2; }
+.skill-group { margin-bottom: 8px; }
+.skill-group .lbl { font-weight: 700; font-size: 9.6pt; letter-spacing: .4px; color: #fff; margin-bottom: 4px; display: block; }
+
+.name { text-align: right; font-family: Poppins, sans-serif; font-size: 34pt; line-height: 1; color: #4d4d4d; letter-spacing: .5px; }
+.name b { font-weight: 700; } .name span { font-weight: 400; }
+.titlebar { background: #535353; color: #fff; text-align: right; padding: 4px 9px; margin: 7px 0 9px; font-size: 11.5pt; }
+.summary { text-align: justify; font-size: 10.4pt; padding: 0 2px; }
+.main h2 { font-family: Poppins, sans-serif; font-weight: 600; font-size: 13pt; letter-spacing: 3.5px; color: #4d4d4d; border-bottom: 1px solid #555; padding-bottom: 3px; margin: 7.5mm 0 9px; }
+.main h2:first-child { margin-top: 0; }
+.timeline { position: relative; padding-left: 20px; }
+.timeline::before { content: ""; position: absolute; left: 4px; top: 8px; bottom: 4px; width: 1.3px; background: #777; }
+.company { position: relative; font-weight: 700; font-size: 11pt; color: #4a4a4a; margin-bottom: 4px; }
+.company::before { content: ""; position: absolute; left: -20px; top: 3px; width: 10px; height: 10px; background: #535353; }
+.company .d { font-weight: 400; color: #6b6b6b; font-size: 10pt; }
+.role { position: relative; display: flex; justify-content: space-between; align-items: baseline; margin: 9px 0 3px; }
+.role::before { content: ""; position: absolute; left: -18.5px; top: 5px; width: 7px; height: 7px; border: 1.3px solid #555; background: #fff; }
+.role .t { font-weight: 600; font-size: 10.8pt; color: #3e3e3e; }
+.role .d, .proj .d { font-size: 9.6pt; color: #6b6b6b; white-space: nowrap; }
+.main ul { padding-left: 17px; }
+.main li { margin-bottom: 2.5px; }
+.main li::marker { color: #555; font-size: 9pt; }
+.proj { margin-bottom: 11px; break-inside: avoid; }
+.proj .head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.proj .n { font-weight: 700; font-size: 10.9pt; color: #3e3e3e; }
+.proj .ctx { font-weight: 400; color: #6b6b6b; font-size: 9.8pt; }
+.proj p { margin: 1px 0 2px; }
+.tags { margin: 2px 0 3px; }
+.tag { display: inline-block; background: #ececec; color: #444; border-radius: 3px; padding: 0 6px; font-size: 9pt; margin-right: 4px; font-weight: 600; }
+.sub { font-family: Poppins, sans-serif; font-size: 9.5pt; font-weight: 600; letter-spacing: 1.5px; color: #777; text-transform: uppercase; margin: 0 0 7px; }
+a { color: inherit; text-decoration: none; }
+.cont { text-align: right; font-family: Poppins, sans-serif; font-size: 10pt; color: #888; letter-spacing: 1px; margin-bottom: 6mm; }
+
+/* VOICE sober, profissional | IDEA folha A4 impressa | PICTURE o próprio currículo | COLOUR cinza grafite do original | TYPE Poppins + Source Sans 3 */
+:root{color-scheme:light dark}
+html{background:light-dark(#e6e6e6,#1d1d1d)}
+.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px max(4vw,14px);background:light-dark(#ffffffee,#2a2a2aee);backdrop-filter:blur(6px);border-bottom:1px solid light-dark(#d6d6d6,#3a3a3a);font-family:Poppins,sans-serif;color:light-dark(#3a3a3a,#eee)}
+.bar .who{font-size:15px}.bar .who b{font-weight:700}
+.bar .acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{font:600 14px/1 Poppins,sans-serif;min-height:40px;padding:0 16px;border-radius:6px;border:1px solid #535353;background:#535353;color:#fff;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn.ghost{background:transparent;color:light-dark(#3a3a3a,#eee);border-color:light-dark(#9a9a9a,#666)}
+.btn:focus-visible{outline:3px solid #8fb3ff;outline-offset:2px}
+.msg{position:absolute;left:0;right:0;top:100%;background:#1f9d55;color:#fff;font:600 13px/1 Poppins,sans-serif;text-align:center;padding:7px 12px;transform:translateY(-100%);opacity:0;pointer-events:none;transition:transform .25s ease,opacity .25s ease}.msg.on{transform:none;opacity:1}.msg.err{background:#b23b3b}@media (prefers-reduced-motion:reduce){.msg{transition:none}}
+.sheets{display:flex;flex-direction:column;align-items:center;gap:22px;padding:18px 0 40px}
+.page{background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.18)}
+@media print{html{background:#fff}.bar,.msg{display:none}.sheets{display:block;padding:0}.page{box-shadow:none;zoom:1!important}}
+[hidden]{display:none!important}.btn{white-space:nowrap}@media(max-width:520px){.lg{display:none}}@media(max-width:520px){.acts{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));width:100%;gap:6px!important}.acts .btn{justify-content:center;padding:0 4px;font-size:12.5px}}@media(max-width:400px){.acts .btn svg{display:none}}
+@media(max-width:520px){.bar{flex-direction:column;gap:8px;padding:8px 10px}.bar .who{font-size:13px}.acts{flex-wrap:nowrap!important;justify-content:center}.btn{font-size:13px;padding:0 10px}}
+</style></head><body>
+<div class="bar"><div class="who"><b>Pedro</b> Leal · Currículo</div><div class="acts">
+<a class="btn ghost" href="https://www.linkedin.com/in/pedro-leal-cc/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="margin-right:7px;fill:currentColor"><path d="M3 3h18v18H3V3zm3.5 7v7.5H9V10H6.5zm1.25-1.2a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8zM11 10v7.5h2.5v-4c0-1.1.6-1.6 1.4-1.6.8 0 1.1.6 1.1 1.6v4h2.5v-4.6c0-2.2-1.2-3.1-2.7-3.1-1.2 0-1.9.6-2.3 1.2V10H11z"/></svg>LinkedIn</a>
+<a class="btn ghost" id="mail" href="mailto:pedroleal2409@gmail.com"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="margin-right:7px;fill:currentColor"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.8-8 5-8-5V17h16V9.8z"/></svg>E-mail</a>
+<a class="btn ghost" id="dl" href="curriculo-pedro-leal.pdf" download="Curriculo 2026 - Pedro Leal.pdf"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="margin-right:7px;fill:currentColor"><path d="M11 3h2v9.2l3.3-3.3 1.4 1.4L12 16 6.3 10.3l1.4-1.4L11 12.2V3zM4 18h16v2H4z"/></svg><span class="lg">Baixar&nbsp;</span>PDF</a>
+<button class="btn" id="pr" type="button"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" style="margin-right:7px;fill:currentColor"><path d="M6 2h12v5H6V2zm-2 7h16a2 2 0 0 1 2 2v6h-4v5H6v-5H2v-6a2 2 0 0 1 2-2zm4 7v4h8v-4H8zm10-4.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2z"/></svg>Imprimir</button>
+</div><div class="msg" id="msg" role="status" aria-live="polite"></div></div>
+<div class="sheets">
+
+<!-- PAGE 1 -->
+<div class="page">
+  <aside class="side">
+    <img class="photo" src="foto.png" alt="">
+    <section>
+      <h3>CONTATO</h3>
+      <div class="contact">
+        <div><svg viewBox="0 0 24 24"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>(81) 98340-9271</div>
+        <div><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2v.5l8 5 8-5V7H4zm16 2.8-8 5-8-5V17h16V9.8z"/></svg>pedroleal2409@gmail.com</div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Recife, PE</div>
+        <div><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3V3zm3.5 7v7.5H9V10H6.5zm1.25-1.2a1.4 1.4 0 1 0 0-2.8 1.4 1.4 0 0 0 0 2.8zM11 10v7.5h2.5v-4c0-1.1.6-1.6 1.4-1.6.8 0 1.1.6 1.1 1.6v4h2.5v-4.6c0-2.2-1.2-3.1-2.7-3.1-1.2 0-1.9.6-2.3 1.2V10H11z"/></svg>linkedin.com/in/pedro-leal-cc</div>
+      </div>
+    </section>
+    <section class="edu">
+      <h3>FORMAÇÃO</h3>
+      <b>UNINASSAU</b>
+      <span class="yr">2023 - 2026</span>
+      Bacharelado em Ciência da Computação (em andamento)
+    </section>
+    <section>
+      <h3>COMPETÊNCIAS</h3>
+      <div class="skill-group"><span class="lbl">Gestão</span>
+        <span class="skill-tag">Scrum Master</span><span class="skill-tag">Sprints</span><span class="skill-tag">Gestão de projetos</span><span class="skill-tag">Gestão de produto</span><span class="skill-tag">Requisitos</span></div>
+      <div class="skill-group"><span class="lbl">Sistemas e dados</span>
+        <span class="skill-tag">Bitrix24</span><span class="skill-tag">Automações</span><span class="skill-tag">Análise de processos</span><span class="skill-tag">Dashboards</span></div>
+      <div class="skill-group"><span class="lbl">Desenvolvimento</span>
+        <span class="skill-tag">Next.js</span><span class="skill-tag">Supabase</span><span class="skill-tag">Arduino</span><span class="skill-tag">Prototipação</span></div>
+      <div class="skill-group"><span class="lbl">Pessoas</span>
+        <span class="skill-tag">Liderança</span><span class="skill-tag">Treinamentos</span><span class="skill-tag">Oratória</span><span class="skill-tag">Suporte ao usuário</span></div>
+    </section>
+  </aside>
+
+  <main class="main">
+    <div class="name"><b>Pedro</b> <span>Leal</span></div>
+    <div class="titlebar">Analista Júnior de Sistemas</div>
+    <p class="summary">Estudante de Ciência da Computação e Analista Júnior de Sistemas, com quase 3 anos de experiência em TI no mercado imobiliário. Atuo como Scrum Master, administro o Bitrix24 e sou responsável por ferramentas internas como o Flow e o Radar de Performance, da conversa com os usuários ao desenvolvimento, implantação e suporte. Foco em melhoria contínua e em soluções que gerem valor real para usuários e negócios.</p>
+
+    <h2>EXPERIÊNCIA</h2>
+    <div class="timeline">
+      <div class="company">Nogueira Venda de Imóveis · Hub On <span class="d">(fev. 2024 - o momento)</span></div>
+
+      <div class="role"><span class="t">Analista Júnior de Sistemas</span><span class="d">set. 2026 - atual</span></div>
+      <ul>
+        <li>Scrum Master junto a um fornecedor de tecnologia: sprints, dailies e entregas.</li>
+        <li>Responsável pelo Bitrix24 e pelas ferramentas internas Flow e Radar de Performance: desenvolvimento, melhorias, implantação e suporte.</li>
+        <li>Análise de processos operacionais para encontrar gargalos e criar automações.</li>
+        <li>Treinamentos para corretores e lideranças das superintendências.</li>
+      </ul>
+
+      <div class="role"><span class="t">Auxiliar de Projetos e Tecnologia</span><span class="d">dez. 2025 - set. 2026</span></div>
+      <ul>
+        <li>Scrum Master da equipe de desenvolvimento de um fornecedor.</li>
+        <li>Administração e evolução do Bitrix24, com novas funcionalidades para fluxos internos e força de vendas.</li>
+        <li>Criação da Esteira de Atendimento DP no Bitrix24.</li>
+      </ul>
+
+      <div class="role"><span class="t">Estagiário de Gestão e Tecnologia da Informação</span><span class="d">fev. 2024 - dez. 2025</span></div>
+      <ul>
+        <li>Suporte técnico, atendimento a usuários e gestão de chamados.</li>
+        <li>Registro e controle de documentos e dados em sistemas.</li>
+        <li>Atualização de relatórios, manuais e procedimentos técnicos.</li>
+        <li>Propostas de melhoria em processos e na usabilidade dos sistemas.</li>
+      </ul>
+    </div>
+
+    <h2>PROJETOS NO HUB ON</h2>
+    <div class="proj">
+      <div class="head"><span class="n">Flow</span><span class="d">ago. 2026 - atual</span></div>
+      <p>Plataforma integrada ao Bitrix24 que automatiza a distribuição de leads, com proteção contra captação concorrente e auditoria para as lideranças.</p>
+      <div class="tags"><span class="tag">Next.js</span><span class="tag">Supabase</span><span class="tag">Bitrix24</span></div>
+      <ul>
+        <li>Levantei os requisitos com os stakeholders e fui Scrum Master do desenvolvimento, feito por Rafael Arcanjo (<a href="https://www.linkedin.com/in/rafaeladsdev/">linkedin.com/in/rafaeladsdev</a>).</li>
+        <li>Entregue a uma operação em set. 2026 e expandido a todas as superintendências em out. 2026.</li>
+        <li>Hoje cuido do produto por completo: evolução, correções, treinamentos e suporte. Leads do Flow já viraram vendas.</li>
+      </ul>
+    </div>
+  </main>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page">
+  <aside class="side">
+    <section>
+      <h3>CERTIFICADOS</h3>
+      <ul>
+        <li><b>Sistemas com IA: do protótipo ao agente</b> <span class="muted">(CESAR School - ago. 2026)</span></li>
+        <li><b>Rec'n'Play 2025</b> <span class="muted">(participação - nov. 2025)</span></li>
+        <li><b>FluêncIA: IA Generativa</b> <span class="muted">(Fundação Bradesco - jul. 2025)</span></li>
+        <li><b>Imersão Acelera Time Comunicação</b> <span class="muted">(Grupo Acelerador - jul. 2025)</span></li>
+        <li><b>Introdução à Gestão de Projetos</b> <span class="muted">(Fundação Bradesco - jun. 2025)</span></li>
+        <li><b>Processo de Julgamento e Tomada de Decisões Responsáveis</b> <span class="muted">(Fundação Bradesco - mai. 2025)</span></li>
+        <li><b>Lei Geral de Proteção de Dados (LGPD)</b> <span class="muted">(Fundação Bradesco - abr. 2025)</span></li>
+        <li><b>Oratória e Comunicação</b> <span class="muted">(MPE Select - abr. 2024)</span></li>
+      </ul>
+    </section>
+  </aside>
+
+  <main class="main">
+    <div class="cont">PEDRO LEAL · CONTINUAÇÃO</div>
+    <h2>PROJETOS NO HUB ON</h2>
+    <div class="proj">
+      <div class="head"><span class="n">Radar de Performance</span><span class="d">set. 2026 - atual</span></div>
+      <p>Painel que dá ao RH uma visão 360° do desempenho dos corretores.</p>
+      <ul>
+        <li>Conduzi de ponta a ponta: requisição, desenvolvimento e implantação.</li>
+        <li>Entregue em set. 2026, com melhorias em out. 2026 e manutenção contínua.</li>
+      </ul>
+    </div>
+    <div class="proj">
+      <div class="head"><span class="n">Esteira de Atendimento DP no Bitrix24</span><span class="d">abr. - ago. 2026</span></div>
+      <p>Pipeline de atendimento entre corretores e Departamento Pessoal.</p>
+      <ul>
+        <li>Projeto autoral, do diagnóstico e arquitetura de processos à automação e ao treinamento de usuários.</li>
+        <li>Eliminou processos manuais, centralizou a comunicação e teve alta satisfação dos corretores.</li>
+      </ul>
+    </div>
+
+    <h2>PROJETOS ACADÊMICOS</h2>
+    <div class="proj">
+      <div class="head"><span class="n">Focus: Seu corpo anda, sua mente evolui</span><span class="d">mar. - jun. 2026</span></div>
+      <ul><li>Plataforma que une atividade física e aprendizado com IA: treinos, metas, hidratação e indicadores. Fui co-idealizador e Scrum Master da equipe.</li></ul>
+    </div>
+    <div class="proj">
+      <div class="head"><span class="n">Sistema Sentinela do Varejo</span><span class="d">ago. - dez. 2025</span></div>
+      <ul><li>Solução antifurto com Arduino e sensores, testada em uma loja de roupas real. Idealizei e liderei, cuidando da arquitetura, do circuito, do código e da validação.</li></ul>
+    </div>
+    <div class="proj">
+      <div class="head"><span class="n">Palestra "Um Papo Sobre ChatGPT"</span><span class="d">set. - nov. 2024</span></div>
+      <ul><li>Palestra interativa sobre IA para estudantes do ensino médio, abordando impactos, ética e mercado. Idealizei, liderei e cuidei do relacionamento com o colégio.</li></ul>
+    </div>
+    <div class="proj">
+      <div class="head"><span class="n">APP Sundhed Først (Saúde em Primeiro Lugar)</span><span class="d">set. - dez. 2023</span></div>
+      <ul><li>Protótipo e pitch de um aplicativo de autocuidado e saúde mental. Idealizei, liderei e prototipei o aplicativo.</li></ul>
+    </div>
+  </main>
+</div>
+</div>
+<script>
+{
+const pages=[...document.querySelectorAll('.page')];
+const fit=()=>{const w=document.documentElement.clientWidth-24;const pw=210*96/25.4;const z=Math.min(1,w/pw);pages.forEach(p=>p.style.zoom=z)};
+fit();addEventListener('resize',fit);
+let tm;const say=(t,err)=>{msg.textContent=t;msg.classList.toggle('err',!!err);msg.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>msg.classList.remove('on'),3500)};
+document.getElementById('pr').addEventListener('click',()=>window.print());
+const btn=document.getElementById('dl'),msg=document.getElementById('msg'),mail=document.getElementById('mail');
+mail.addEventListener('click',()=>{say('E-mail: pedroleal2409@gmail.com');try{navigator.clipboard.writeText('pedroleal2409@gmail.com').then(()=>{say('✓ E-mail copiado: pedroleal2409@gmail.com')}).catch(()=>{})}catch(e){}});
+}
+</script>
+</body></html>
